@@ -1,10 +1,10 @@
 {
-  "version": "0.8.0",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.8.0.bin",
-  "size": 1910352,
-  "sha256": "ccf7d5344d03f123588ba28a31e2da410e4d7bf1534d41870e0e8720d7b45030",
-  "signature": "b86729e31b9c4e2a4b730f99d5b6a1d6349dd2a5f57e9efc6d6b1c824dbce736756d452297b5da133349731fadf57412ad49c5bed618b867ef9bccfb3126800c",
-  "notes": "Adds PM4.0, NOx and pressure to the sensor's history, for the new readings in LumeAir 1.4. History saved by earlier firmware is cleared once.",
-  "released": "2026-11-24",
-  "commit": "5da8c42"
+  "version": "0.9.0",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.9.0.bin",
+  "size": 1912816,
+  "sha256": "9b85e02acc3484b8f3b66c75f18e9c81f56ea2f364b7ef29692669c9f2adba6c",
+  "signature": "f8d558a2414a8c1617ba18373ae53e2a12aac37697b3b31cf658a2f5b6f18644c628ad91d1711c1e3deeda6526e30ec04793d0ba10417a8200065b2487cd360e",
+  "notes": "Adjust temperature and humidity from the app or Home Assistant. Readings are corrected for the warmth of the case (default -8.1 \u00b0C).",
+  "released": "2026-11-29",
+  "commit": "c3b9777"
 }
