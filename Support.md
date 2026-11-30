@@ -57,6 +57,15 @@ Once a week, at night, the sensor cleans its fan by running it at full speed for
 
 The VOC index compares the air with what's normal for that room, where about **100 is normal**. It learns the room over its first few hours, so readings settle down after that. The sensor keeps what it has learned through app updates and restarts, and after a short power cut. It only starts learning again after being unplugged for more than an hour.
 
+### Temperature or humidity seem off
+
+The sensor sits in its case, which runs a little warm, so each sensor corrects its temperature and humidity. If they don't match a thermometer or hygrometer you trust, adjust them:
+
+- **In the app:** go to **Settings › Sensors**, open the sensor's menu, and choose **Adjust temperature & humidity…**.
+- **In Home Assistant:** on the sensor's device page, under **Configuration**, set **Temperature offset** and **Humidity offset**.
+
+Lower the temperature offset if the room reads too warm. Humidity follows the temperature correction by itself; the humidity offset is only a small extra adjustment. The settings are kept on the sensor, so the app, other phones and Home Assistant all use them, and they apply to the sensor's whole history. **Reset to defaults** in the app puts them back. This needs sensor firmware 0.9.0 or later.
+
 ### What do the colors mean?
 
 In the app, go to **Settings › What the colors mean**. Particle ratings follow the US EPA Air Quality Index. Readings are informational and are not medical advice.
