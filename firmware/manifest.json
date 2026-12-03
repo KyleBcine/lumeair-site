@@ -1,10 +1,15 @@
 {
-  "version": "0.9.0",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.9.0.bin",
-  "size": 1912816,
-  "sha256": "9b85e02acc3484b8f3b66c75f18e9c81f56ea2f364b7ef29692669c9f2adba6c",
-  "signature": "f8d558a2414a8c1617ba18373ae53e2a12aac37697b3b31cf658a2f5b6f18644c628ad91d1711c1e3deeda6526e30ec04793d0ba10417a8200065b2487cd360e",
-  "notes": "Adjust temperature and humidity from the app or Home Assistant. Readings are corrected for the warmth of the case (default -8.1 \u00b0C).",
-  "released": "2026-11-29",
-  "commit": "c3b9777"
+  "version": "0.10.0",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.0.bin",
+  "size": 1927280,
+  "sha256": "90f2a8bffd36174c086f8ef73873d8c71f6343f76c31ca09e057ed420fa7233f",
+  "signature": "b22520770d95082c10c3738544e1bd7eef248c109b7f3be1aa1cb3816741029e245a8b2d8d55447635c740a6d2c0a69bbbb19c45a566add796969dbc2bc7eb01",
+  "pq_signature": {
+    "algorithm": "ML-DSA-87",
+    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.0.bin.mldsa87",
+    "sha256": "6a3414b4677579290b2d6989b646889234151efe507d53839a6a441e9dbcdc6f"
+  },
+  "notes": "Firmware updates now need a second, post-quantum signature (ML-DSA-87) as well as the existing one.",
+  "released": "2026-12-03",
+  "commit": "015659d"
 }
