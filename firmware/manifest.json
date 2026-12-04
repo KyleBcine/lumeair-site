@@ -1,15 +1,15 @@
 {
-  "version": "0.10.1",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.1.bin",
-  "size": 1927600,
-  "sha256": "732af8f521522648df50871785e7e8788b09d5eba1974b8ea33b584b682db7c0",
-  "signature": "ab72ca9d0217c32bfde6187783e547a007edeec245a582c0d41c2460122e3ab04bc3713d15fab18ad8a268f542528c698cba0184afab28173db85bbd4cd4890e",
+  "version": "0.11.0",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.0.bin",
+  "size": 1942480,
+  "sha256": "804e193db7b3e86951daede09a64a70dde4ab3448536b4bae96fd0fbc3269f0e",
+  "signature": "2bb7a6f80bbdbef43522ed4a563d55c660a52cb0021b0f254cc10d6d1c10e3fd47ce210bbba4a5372c9f313c048d94af7e1b83bb34eabe408e376cd26c1b840a",
   "pq_signature": {
     "algorithm": "ML-DSA-87",
-    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.1.bin.mldsa87",
-    "sha256": "5e3a24c80cf1669817d41edcfa2c1e32ead3a4d7233b67b9e756b692357d1d67"
+    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.0.bin.mldsa87",
+    "sha256": "d4d443787a6de69bef296def593f32a4869f924120e61ae4c094ba992c04d2f5"
   },
-  "notes": "Maintenance update. No changes you'll notice.",
-  "released": "2026-12-03",
-  "commit": "015659d-dirty"
+  "notes": "Bluetooth setup is now protected with post-quantum encryption (ML-KEM-1024) as well as the existing encryption. Setting up a sensor needs the latest LumeAir Home app.",
+  "released": "2026-12-04",
+  "commit": "9fe1e20"
 }

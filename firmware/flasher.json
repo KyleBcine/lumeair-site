@@ -1,13 +1,13 @@
 {
   "name": "LumeAir",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "lumeair-0.10.1-factory.bin",
+          "path": "lumeair-0.11.0-factory.bin",
           "offset": 0
         }
       ]
