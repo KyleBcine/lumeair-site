@@ -1,15 +1,15 @@
 {
-  "version": "0.10.0",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.0.bin",
-  "size": 1927280,
-  "sha256": "90f2a8bffd36174c086f8ef73873d8c71f6343f76c31ca09e057ed420fa7233f",
-  "signature": "b22520770d95082c10c3738544e1bd7eef248c109b7f3be1aa1cb3816741029e245a8b2d8d55447635c740a6d2c0a69bbbb19c45a566add796969dbc2bc7eb01",
+  "version": "0.10.1",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.1.bin",
+  "size": 1927600,
+  "sha256": "732af8f521522648df50871785e7e8788b09d5eba1974b8ea33b584b682db7c0",
+  "signature": "ab72ca9d0217c32bfde6187783e547a007edeec245a582c0d41c2460122e3ab04bc3713d15fab18ad8a268f542528c698cba0184afab28173db85bbd4cd4890e",
   "pq_signature": {
     "algorithm": "ML-DSA-87",
-    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.0.bin.mldsa87",
-    "sha256": "6a3414b4677579290b2d6989b646889234151efe507d53839a6a441e9dbcdc6f"
+    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.10.1.bin.mldsa87",
+    "sha256": "5e3a24c80cf1669817d41edcfa2c1e32ead3a4d7233b67b9e756b692357d1d67"
   },
-  "notes": "Firmware updates now need a second, post-quantum signature (ML-DSA-87) as well as the existing one.",
+  "notes": "Maintenance update. No changes you'll notice.",
   "released": "2026-12-03",
-  "commit": "015659d"
+  "commit": "015659d-dirty"
 }
