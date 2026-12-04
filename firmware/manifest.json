@@ -1,15 +1,15 @@
 {
-  "version": "0.11.0",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.0.bin",
-  "size": 1942480,
-  "sha256": "804e193db7b3e86951daede09a64a70dde4ab3448536b4bae96fd0fbc3269f0e",
-  "signature": "2bb7a6f80bbdbef43522ed4a563d55c660a52cb0021b0f254cc10d6d1c10e3fd47ce210bbba4a5372c9f313c048d94af7e1b83bb34eabe408e376cd26c1b840a",
+  "version": "0.11.1",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.1.bin",
+  "size": 1942784,
+  "sha256": "5e38951f7e0dec3c32d8b2927ffd69493465399781e569a4a9361408caa80fb8",
+  "signature": "d7bfeb4767a74155ffb4dfe0fc7931ecdb000a77caf0cb2f78f33a227d76be690c3eb08d6bf4e8896f8f1e9bb037686337c3ab3cfa987d4c851c8e51e968a901",
   "pq_signature": {
     "algorithm": "ML-DSA-87",
-    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.0.bin.mldsa87",
-    "sha256": "d4d443787a6de69bef296def593f32a4869f924120e61ae4c094ba992c04d2f5"
+    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.1.bin.mldsa87",
+    "sha256": "c584c33889cb3d77563446eab4c29729ddbace4d25818a0793ffa84d26299dad"
   },
-  "notes": "Bluetooth setup is now protected with post-quantum encryption (ML-KEM-1024) as well as the existing encryption. Setting up a sensor needs the latest LumeAir Home app.",
+  "notes": "Temperature is now corrected by -5.7 \u00b0C by default (was -8.1 \u00b0C), so sensors using the default read about 2.4 \u00b0C warmer. An offset you've set yourself is kept.",
   "released": "2026-12-04",
-  "commit": "9fe1e20"
+  "commit": "6bdbe32"
 }
