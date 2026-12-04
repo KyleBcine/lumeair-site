@@ -31,6 +31,10 @@ Each sensor accepts changes only from a phone that holds its access key. To use 
 - **Share it:** on the first phone, go to **Settings › Sensors**, open the sensor's menu, and choose **Share pair code**. On the new phone, choose **Add a sensor already on Wi-Fi** and scan the code. Share the code only with people you trust: it gives full access to the sensor.
 - **Start over:** factory reset the sensor (see below), then set it up again on the new phone.
 
+### Setting up stopped working after a firmware update
+
+From firmware 0.11.0, sensors protect the Wi-Fi password and access key sent during setup with post-quantum encryption, so a recording of the setup stays private even from a future quantum computer. Older versions of LumeAir Home don't have it, and the sensor refuses them. Update the app from the App Store or Google Play, then set the sensor up again. Nothing on the sensor changes when it refuses an older app.
+
 ## Readings
 
 ### A room says "offline" or "Cannot reach sensor"
