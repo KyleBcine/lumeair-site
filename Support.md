@@ -98,7 +98,7 @@ If you set a sensor up again later, Home Assistant asks for its new pair code. F
 A factory reset erases the sensor's Wi-Fi details, access key, alert settings and stored readings. You'll need to set it up again afterwards.
 
 - **From the app:** go to **Settings › Sensors**, open the sensor's menu, and choose **Factory reset…**.
-- **On the sensor:** hold its **BOOT** button for **10 seconds**. The light starts blinking after 3 seconds; keep holding. Letting go early erases nothing.
+- **On the sensor:** hold its **BOOT** button (on the current case, the BOOT lever on the lid) for **10 seconds**. The light starts blinking after 3 seconds; keep holding. Letting go early erases nothing.
 
 ## Building your own sensor
 
