@@ -10,10 +10,11 @@ A LumeAir is a small circuit board carrying a Seeed Studio XIAO ESP32-S3, a Sens
 >
 > **Either way, buy a Sensirion SEN66 separately.** It's the air-quality sensor itself, and it doesn't come with the board.
 
-**Downloads** (board revision 1.0, case version 5.3):
+**Downloads** (board revision 1.0, case version 8.1):
 [Gerbers](https://github.com/KyleBcine/lumeair-hardware/releases/latest/download/LumeAir-gerbers.zip) ·
 [Parts list (BOM)](https://github.com/KyleBcine/lumeair-hardware/releases/latest/download/LumeAir-BOM.zip) ·
-[Case (STL)](https://github.com/KyleBcine/lumeair-hardware/releases/latest/download/LumeAir-case-STL.zip)
+[Case (3MF)](https://github.com/KyleBcine/lumeair-hardware/releases/latest/download/LumeAir-case.3mf) ·
+[Case (STEP)](https://github.com/KyleBcine/lumeair-hardware/releases/latest/download/LumeAir-case.step)
 
 All the design files live in the [lumeair-hardware](https://github.com/KyleBcine/lumeair-hardware) repository, under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license: you're welcome to build and share them for non-commercial use.
 
@@ -52,7 +53,7 @@ For manufacturer part numbers, see the full
 |---|---|---|
 | 1 | Sensirion SEN66 | The air-quality sensor |
 | 1 | JST GH 1.25 mm pitch, 6-pin cable, 100 mm | Connects the SEN66 to the board, e.g. [Adafruit 5754](https://www.adafruit.com/product/5754) |
-| 4 | M3 × 40 mm countersunk socket-head screws | Close the case |
+| 4 | M3 × 8 mm screws | Close the case |
 | 2 | M2 × 4 mm screws | Hold the board |
 | 1 | USB-C power supply and cable | Any USB phone charger, 5 V, 1 A or more |
 | | PLA filament | For the case |
@@ -93,17 +94,19 @@ The order isn't critical, but working from the smallest parts to the largest is 
 
 ## 4. Print the case
 
-Print the **Base**, **MidPlate** and **Shell** from the STL zip in PLA, using your slicer's standard PLA settings.
+The case has two parts: the **Chassis**, with separate chambers for the SEN66 and the electronics, and the **Lid**, with built-in levers for the XIAO's BOOT and RESET buttons.
 
-Want to change the design? The STEP files in the [lumeair-hardware](https://github.com/KyleBcine/lumeair-hardware) repository open in CAD.
+Open the [3MF file](https://github.com/KyleBcine/lumeair-hardware/releases/latest/download/LumeAir-case.3mf) in Bambu Studio or OrcaSlicer. Both parts are laid out on one plate, set up for PLA: 0.2 mm layers, 15% infill, and no supports.
+
+Want to change the design? The [STEP file](https://github.com/KyleBcine/lumeair-hardware/releases/latest/download/LumeAir-case.step) opens in CAD.
 
 ## 5. Put it together
 
 1. **Attach the antenna** that comes with the XIAO to its U.FL socket. Without it, Wi-Fi barely works.
-2. **Screw the board onto the MidPlate** with the two M2 × 4 mm screws.
-3. **Place the SEN66** so its air inlet lines up with the intake vents on the case.
+2. **Screw the board into the Chassis's electronics chamber** with the two M2 × 4 mm screws.
+3. **Place the SEN66 in the sensor chamber** so its air inlet lines up with the intake vents.
 4. **Connect the SEN66** to the board with the JST GH cable.
-5. **Close the case** by screwing the Base to the Shell with the four M3 × 40 mm countersunk screws.
+5. **Close the case:** fit the Lid and fasten it with the four M3 × 8 mm screws. Its two levers sit over the XIAO's BOOT and RESET buttons, so you can press them with the case closed.
 
 ## 6. Install the firmware
 
@@ -118,7 +121,7 @@ Plug the XIAO into your computer with a USB-C data cable, then press the button 
 3. On a first install, choose to **erase** the board. Installing takes a minute or two.
 4. When it's done, unplug the XIAO and plug it back in.
 
-> **Don't see the XIAO in the list?** Hold its **BOOT** button (marked **B**) while you plug it in, let go, then press **Connect** again. If that doesn't help, try another cable: some USB-C cables only carry power.
+> **Don't see the XIAO in the list?** Hold the **BOOT** lever on the Lid (the XIAO's button marked **B**) while you plug it in, let go, then press **Connect** again. If that doesn't help, try another cable: some USB-C cables only carry power.
 
 The button installs the latest release. After that, the sensor keeps itself up to date: the app offers each new version.
 
