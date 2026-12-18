@@ -1,15 +1,15 @@
 {
-  "version": "0.11.1",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.1.bin",
-  "size": 1942784,
-  "sha256": "5e38951f7e0dec3c32d8b2927ffd69493465399781e569a4a9361408caa80fb8",
-  "signature": "d7bfeb4767a74155ffb4dfe0fc7931ecdb000a77caf0cb2f78f33a227d76be690c3eb08d6bf4e8896f8f1e9bb037686337c3ab3cfa987d4c851c8e51e968a901",
+  "version": "0.11.2",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.2.bin",
+  "size": 1949680,
+  "sha256": "3c16c0bc0f3c5cb6e6a93288adff07e56c149e4e0f268ce1261c5639ad176e0e",
+  "signature": "8cd89b5589ab0fab98678c2f9cf1eb14547b6740d6d56fdad597bdaecc434f9de47c648407b80a4aa0e7a80b9164678e34c6e4f6ef675da783a2cb4c6e945900",
   "pq_signature": {
     "algorithm": "ML-DSA-87",
-    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.1.bin.mldsa87",
-    "sha256": "c584c33889cb3d77563446eab4c29729ddbace4d25818a0793ffa84d26299dad"
+    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.2.bin.mldsa87",
+    "sha256": "4707ba5ba1acd070faa2d32978841df5bdbda8ddd4bb9dcef86d795c67a05e91"
   },
-  "notes": "Temperature is now corrected by -5.7 \u00b0C by default (was -8.1 \u00b0C), so sensors using the default read about 2.4 \u00b0C warmer. An offset you've set yourself is kept.",
-  "released": "2026-12-04",
-  "commit": "6bdbe32"
+  "notes": "Updates the sensor's underlying system software. Nothing changes in how you use your sensor.",
+  "released": "2026-12-18",
+  "commit": "b1e4521"
 }
