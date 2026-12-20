@@ -1,15 +1,15 @@
 {
-  "version": "0.11.3",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.3.bin",
-  "size": 1952416,
-  "sha256": "778fe547e84419fd68138a6b5c3b3475d0f28bc4f1a3d9f441dbe9ebbead49f8",
-  "signature": "1aadeba508cd5847e7713342e9dc4cf0e2e5de389c60bad9c93aaf910526aa9eacb7508a31794908ff24b446c6c3d39d373ae1dcb7ea527af423c974ebab3306",
+  "version": "0.11.4",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.4.bin",
+  "size": 1952144,
+  "sha256": "e5f0b3bc7d94ac0976f5b89cf150ff9546184cca296c9bbf4ad7b9f1e97bbfb4",
+  "signature": "c3ee8d51fcda5f1f7a9b91101c4447f235fa8143b585b4d13160ed3b172a2abcd38e376c3c8fa202171e390af7d640474440d065ee5e1954aa0842ee84d0370a",
   "pq_signature": {
     "algorithm": "ML-DSA-87",
-    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.3.bin.mldsa87",
-    "sha256": "900d0291c802a513bb54d17bc616372c97513deb06e3f0d8f8eb0524420ec1eb"
+    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.4.bin.mldsa87",
+    "sha256": "b213f9f59b06650d048edf01ba9706fab9b32c99783e0d87a75454d39e721b9f"
   },
-  "notes": "Makes updates, setup and history more reliable, and factory reset now erases everything. Readings go blank if the sensor stops responding.",
+  "notes": "Updates and phone alerts now work right after the sensor restarts. If your sensor has just restarted, wait 2 minutes before installing this update.",
   "released": "2026-12-19",
-  "commit": "3ec9910"
+  "commit": "6ae32f0"
 }
