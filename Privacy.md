@@ -48,7 +48,7 @@ Each LumeAir sensor keeps its own settings and readings in its built-in memory. 
 - Your alert thresholds, quiet hours and time zone.
 - The room name and ntfy or Pushover details, if you set up notifications.
 
-On your home network, the app and sensor talk over plain HTTP. With sensor firmware 0.7.0 or later, the app signs every request with the sensor's access key instead of sending the key, and encrypts your ntfy or Pushover details when it saves them, so someone watching your network can't copy either. Earlier firmware receives the access key with each request. The sensor accepts Bluetooth setup connections only when it has no Wi-Fi settings, and for 2 minutes after it restarts. Once set up, it accepts new Wi-Fi details only from a phone that holds its access key.
+On your home network, the app and sensor talk over plain HTTP. With sensor firmware 0.7.0 or later, the app signs every request with the sensor's access key instead of sending the key, and encrypts your ntfy token or Pushover details when it saves them, so someone watching your network can't copy them. From firmware 0.12.0 your ntfy topic is encrypted too, both when the app saves it and when it reads it back, and the sensor refuses requests that carry the access key itself. Earlier firmware receives the access key with each request. The sensor accepts Bluetooth setup connections only when it has no Wi-Fi settings, and for 2 minutes after it restarts. A sensor that hasn't been set up yet (or was factory reset) takes its first setup only in the 2 minutes after its BOOT button is pressed (firmware 0.12.0 or later). Once set up, it accepts new Wi-Fi details only from a phone that holds its access key.
 
 ## Permissions and why we ask
 
@@ -76,7 +76,7 @@ Apart from the firmware update check, these services are involved only when you 
 | Google ML Kit (Android only) | You scan a pair code | Diagnostic data about the scanner: your phone's make, model and Android version, the app's name and version, an identifier for this installation that isn't meant to identify you or your phone, and how the scanner performed, including errors. Google says it sends this encrypted and doesn't pass it to third parties. It never receives the camera image or the code. On iPhone, the app uses Apple's built-in scanner, which sends nothing. |
 | Google Play or Apple's App Store | You install or update the app | What their own policies describe, such as crash reports if you've allowed your phone to share them with developers. |
 
-Anyone who knows your ntfy topic name can read alerts sent to it on a public server. The app makes it long and random so it can't be guessed. Treat it like a password, or use your own ntfy server. Phones that hold a sensor's access key can see its topic, so everyone using the sensor can subscribe to the same alerts.
+Anyone who knows your ntfy topic name can read alerts sent to it on a public server. The app makes it long and random so it can't be guessed. Treat it like a password, or use your own ntfy server. Phones that hold a sensor's access key can see its topic, so everyone using the sensor can subscribe to the same alerts. Before firmware 0.12.0 the topic crossed your Wi-Fi unencrypted, so once all your sensors are updated, the app offers to make a new one.
 
 ## What we don't do
 
@@ -98,7 +98,7 @@ You control all of it, because it lives on your own devices.
 
 Each sensor gets its own random access key during setup, and it answers only requests signed with it (on firmware before 0.7.0, requests that carry it). The key itself doesn't cross your network. The app keeps those keys, and your ntfy or Pushover details, in your phone's encrypted storage. Sensors send notifications to ntfy and Pushover over HTTPS. Firmware updates are downloaded over HTTPS and signed: a sensor installs one only if its signature matches LumeAir's key, and otherwise keeps its current firmware.
 
-Inside your home network, the app and sensors talk over plain HTTP. Someone on your Wi-Fi network could see readings and alert settings, though not access keys or notification details, so your network's Wi-Fi password is what keeps others off it. No system is perfectly secure; if you find a security problem, please tell us using the contact below.
+Inside your home network, the app and sensors talk over plain HTTP. Someone on your Wi-Fi network could see readings and alert settings, though not access keys or notification details (with firmware before 0.12.0, they could see your ntfy topic), so your network's Wi-Fi password is what keeps others off it. No system is perfectly secure; if you find a security problem, please tell us using the contact below.
 
 ## Children
 

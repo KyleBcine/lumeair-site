@@ -8,11 +8,17 @@ Need help with your LumeAir sensor or the LumeAir Home app? Start with the answe
 
 To set up a new sensor, open LumeAir Home, choose **Set up a new sensor**, and follow the steps. Keep your phone close to the sensor, and have your Wi-Fi password ready.
 
+Just before you tap **Connect**, press the sensor's **BOOT** button once (on the current case, the BOOT lever on the lid). A new or factory-reset sensor only accepts setup in the 2 minutes after a press, so someone else nearby can't set it up first. Setting up a sensor this phone already has doesn't need it.
+
 ### The app can't find my sensor
 
 - Make sure the sensor is plugged in, and keep your phone within a few meters of it.
 - Check that Bluetooth is on, and that LumeAir Home is allowed to use it (on Android, the **Nearby devices** permission).
 - A sensor that's already on Wi-Fi only shows up for **2 minutes after it restarts**. Unplug it for a few seconds, plug it back in, then tap **Scan again**.
+
+### The app says the sensor is waiting for its BOOT button
+
+Press the sensor's **BOOT** button once, then tap **Try again** within 2 minutes. Nothing was changed on the sensor. You need LumeAir Home 1.6.0 or later to set up a sensor on firmware 0.12.0 or later.
 
 ### My Wi-Fi network isn't in the list
 
@@ -98,7 +104,7 @@ If you set a sensor up again later, Home Assistant asks for its new pair code. F
 A factory reset erases the sensor's Wi-Fi details, access key, alert settings and stored readings. You'll need to set it up again afterwards.
 
 - **From the app:** go to **Settings › Sensors**, open the sensor's menu, and choose **Factory reset…**.
-- **On the sensor:** hold its **BOOT** button (on the current case, the BOOT lever on the lid) for **10 seconds**. The light starts blinking after 3 seconds; keep holding. Letting go early erases nothing.
+- **On the sensor:** hold its **BOOT** button (on the current case, the BOOT lever on the lid) for **10 seconds**. The light comes on when you press it and starts blinking after 3 seconds; keep holding. Letting go early erases nothing.
 
 ## Building your own sensor
 

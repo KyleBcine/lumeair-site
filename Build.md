@@ -131,7 +131,8 @@ The installer runs in your browser and is loaded from unpkg.com. Nothing about y
 
 1. Plug the sensor into power.
 2. Open **LumeAir Home** on your phone and choose **Set up a new sensor**.
-3. The app finds the sensor over Bluetooth as **LumeAir-XXXXXX** and connects it to your Wi-Fi.
+3. The app finds the sensor over Bluetooth as **LumeAir-XXXXXX**. Before you tap **Connect**, press the **BOOT** lever on the Lid once: a new sensor only accepts setup in the 2 minutes after a press.
+4. The app connects the sensor to your Wi-Fi.
 
 Readings start within seconds. The VOC and NOx indexes take a few hours to learn the room before they settle.
 
