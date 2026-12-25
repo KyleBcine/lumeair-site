@@ -1,15 +1,15 @@
 {
-  "version": "0.11.4",
-  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.4.bin",
-  "size": 1952144,
-  "sha256": "e5f0b3bc7d94ac0976f5b89cf150ff9546184cca296c9bbf4ad7b9f1e97bbfb4",
-  "signature": "c3ee8d51fcda5f1f7a9b91101c4447f235fa8143b585b4d13160ed3b172a2abcd38e376c3c8fa202171e390af7d640474440d065ee5e1954aa0842ee84d0370a",
+  "version": "0.12.0",
+  "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.12.0.bin",
+  "size": 2035056,
+  "sha256": "7f43dc83d79c45c7c2aa8b23f19bca5508bc14dee282b62824da0c11943409df",
+  "signature": "437480087fe7d8ef71bce2745a7bc1e5720ff0ad159325588ad9ce96e59934c9abbb6074081f738da1a7423779d7f229d7b8dc9226bdd47f3e8eb86c809f1404",
   "pq_signature": {
     "algorithm": "ML-DSA-87",
-    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.11.4.bin.mldsa87",
-    "sha256": "b213f9f59b06650d048edf01ba9706fab9b32c99783e0d87a75454d39e721b9f"
+    "url": "https://kylebcine.github.io/lumeair-site/firmware/lumeair-0.12.0.bin.mldsa87",
+    "sha256": "9d539458bcc117a1f6a26212b97569286c5237426289d4e5de58d8f2e3b40a9e"
   },
-  "notes": "Updates and phone alerts now work right after the sensor restarts. If your sensor has just restarted, wait 2 minutes before installing this update.",
-  "released": "2026-12-19",
-  "commit": "6ae32f0"
+  "notes": "Phone alert topics are now encrypted over Wi-Fi, and a new sensor needs a press of its BOOT button before setup. Update the LumeAir Home app to 1.6.0 before installing this.",
+  "released": "2026-12-24",
+  "commit": "292ab7f"
 }
